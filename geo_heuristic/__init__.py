@@ -1,0 +1,1 @@
+"""Heurística geométrica."""

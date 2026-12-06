@@ -1,0 +1,11 @@
+{
+  "python": "3.12.10",
+  "system": "Windows-11-10.0.26300-SP0",
+  "date": "2026-12-06",
+  "bb_cpu_limit_s": 2.0,
+  "annealing_steps_per_restart": 600,
+  "replicas": 5,
+  "memory": "pico Python con tracemalloc; modelo compartido excluido",
+  "quality": "frentes de la pasada de CPU; referencia agrupada por instancia",
+  "cpu": "CPU por llamada; tandas de al menos 0,05 s para evitar medidas de cero"
+}
